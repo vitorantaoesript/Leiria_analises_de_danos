@@ -16,6 +16,17 @@ Não é preciso ser programador. A ideia é perceber como estas ferramentas func
 
 ---
 
+## 🧭 O que vou aprender
+
+Ao longo deste projeto, vou aprender a:
+
+- **Trabalhar com o Claude Code através de uma interface gráfica**: usar o Claude Code numa aplicação com janelas e botões, sem ter de escrever comandos num ecrã preto.
+- **Gerir projetos com o GitHub**: organizar, guardar e partilhar o projeto na internet.
+- **Criar e recuperar versões**: guardar o estado do projeto em momentos importantes e voltar a uma versão anterior quando for preciso.
+- **Comparar alterações entre diferentes versões**: ver o que foi acrescentado, apagado ou modificado de uma versão para a outra.
+- **Utilizar inteligência artificial para desenvolver projetos sem precisar de programar manualmente**: descrever o que quero em linguagem normal e deixar o Claude Code tratar do trabalho técnico.
+
+
 ## 🤖 O que é o Claude Code?
 
 O **Claude Code** é um assistente de inteligência artificial que trabalha diretamente nas pastas e ficheiros do nosso computador.
@@ -80,6 +91,5 @@ Nos primeiros passos, cada etapa será feita com calma e só quando decidirmos a
 
 ## 📌 Próximos passos
 
-- Ler este ficheiro e confirmar que as ideias estão claras.
 - Fazer o primeiro registo (commit) no Git, quando estivermos prontos.
 - Enviar esse registo para o GitHub.
