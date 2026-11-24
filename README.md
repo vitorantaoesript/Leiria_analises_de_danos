@@ -90,6 +90,30 @@ Nos primeiros passos, cada etapa será feita com calma e só quando decidirmos a
 
 ---
 
+## 🛠️ O meu método de trabalho com IA
+
+Este é o caminho que sigo sempre que quero melhorar o projeto com a ajuda do Claude:
+
+1. **Definir o objetivo com o Claude**
+   Começo por explicar, em linguagem normal, o que quero alcançar. Se a ideia ainda não estiver clara, o Claude ajuda-me a afiná-la antes de avançar.
+
+2. **Analisar os ficheiros existentes**
+   Peço ao Claude que veja o que já existe na pasta. Assim, as alterações respeitam o trabalho já feito e nada se perde por engano.
+
+3. **Pedir as alterações necessárias**
+   Digo ao Claude o que deve criar, acrescentar ou mudar. Posso pedir-lhe que me explique o que vai fazer antes de começar.
+
+4. **Rever as alterações propostas**
+   No painel de alterações vejo o que mudou: o que foi acrescentado aparece a verde e o que foi removido aparece a vermelho. Se algo não estiver bem, peço uma correção.
+
+5. **Guardar uma nova versão no GitHub**
+   Quando estou satisfeito, guardo uma nova versão no Git (um commit), com uma nota curta a explicar o que mudou, e envio-a para o GitHub, onde fica segura na internet.
+
+6. **Recuperar uma versão anterior, se necessário**
+   Se mais tarde perceber que algo correu mal, posso consultar o histórico e voltar a uma versão anterior que funcionava bem.
+
+---
+
 ## 📌 Próximos passos
 
 - Fazer o primeiro registo (commit) no Git, quando estivermos prontos.
