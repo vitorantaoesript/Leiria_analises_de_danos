@@ -26,6 +26,7 @@ Ao longo deste projeto, vou aprender a:
 - **Comparar alterações entre diferentes versões**: ver o que foi acrescentado, apagado ou modificado de uma versão para a outra.
 - **Utilizar inteligência artificial para desenvolver projetos sem precisar de programar manualmente**: descrever o que quero em linguagem normal e deixar o Claude Code tratar do trabalho técnico.
 
+---
 
 ## 🤖 O que é o Claude Code?
 
